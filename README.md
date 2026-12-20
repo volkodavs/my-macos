@@ -12,6 +12,7 @@
 *  [Grammarly](https://www.grammarly.com/about)
 *  [TotalSpaces2](https://totalspaces.binaryage.com/)
 *  [Skitch](https://evernote.com/intl/en/products/skitch)
+* [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Code 
 
